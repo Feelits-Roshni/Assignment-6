@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <style>
+        div{
+            background-color: rgb(224, 199, 229);
+            border:5px solid rgb(53, 8, 50);
+            box-shadow: 5px 10px 6px rgb(58, 43, 60);
+            padding:10px;
+            margin: auto;
+            margin-top: 100px;
+            width:400px;
+            height:500px;
+            text-align: center;
+            font-size: 25px;
+            font-weight: bold;
+            box-sizing: border-box;
+            color: rgb(13, 13, 27);
+            
+            h2{
+                text-align: center;
+                color: rgb(5, 33, 57);
+            }
+        }
+    </style>
+</head>
+<body>
+     <div>
+        <h2>Anna University</h2>
+                    
+        <script>
+            
+            var name=prompt("Enter Name")
+            var m1=parseInt(prompt("Enter Tamil Mark out of 100"))
+             var m2=parseInt(prompt("Enter English Mark out of 100"))
+              var m3=parseInt(prompt("Enter Maths Mark out of 100"))
+               var m4=parseInt(prompt("Enter Physics Mark out of 100"))
+                var m5=parseInt(prompt("Enter Chemistry Mark out of 100"))
+                 var m6=parseInt(prompt("Enter Computer Science Mark out of 100"))
+                 var tot=m1+m2+m3+m4+m5+m6;
+                 var res=tot/6;
+                if (res>=90){
+                  var gra="A";
+                 var Remark= "Excellent";  
+                }else if((res<=89)&&(res>=75))
+                {
+                    var gra="B";
+                     var Remark= "Good";
+                }else if((res>=60)&&(res<=74))
+                {
+                  var gra="C";
+                   var Remark= "Better";
+                }else if((res>=40)&&(res<=59))
+                {
+                   var gra="D";
+                    var Remark= "Should Work Hard";
+                }else if(res<40)
+                {
+                   var gra="F";
+                    var Remark= "Bad";
+                }
+                  document.write("Student Name : ",name+"<br/>")
+                        document.write("Tamil : ",m1+"<br/>")
+                        document.write("English : ",m2+"<br/>")
+                        document.write("Mathematics : ",m3+"<br/>")
+                        document.write("Physics : ",m4+"<br/>")
+                        document.write("Chemistry : ",m5+"<br/>")
+                        document.write("Computer Science : ",m6+"<br/>")
+                        document.write("Total Marks : ",tot+"<br/>")
+                        document.write("Percentage : ",res.toFixed(1)+"%" +"<br/>")
+                        document.write("Grade : ",gra+"<br/>")
+                        document.write("Remarks : ",Remark+"<br/>")
+                   
+                   
+
+        </script>
+     </div>
+</body>
+</html>
